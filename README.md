@@ -162,14 +162,11 @@ yarn pm enable @nocobase/plugin-field-sequence-pro
 ```bash
 # 构建
 yarn build @nocobase/plugin-field-sequence-pro
-
-# 测试（需要 PostgreSQL）
-DB_DIALECT=postgres DB_HOST=localhost DB_PORT=5432 DB_DATABASE=myproject DB_USER=postgres DB_PASSWORD=admin \
-  npx vitest run packages/plugins/@nocobase/plugin-field-sequence-pro/src/server/__tests__/sequence-field-pro.test.ts
 ```
 
 ## License
 
 Apache-2.0
+"# nocobase-plugin-field-sequence-pro" 
 "# nocobase-plugin-field-sequence-pro" 
 "# nocobase-plugin-field-sequence-pro" 
