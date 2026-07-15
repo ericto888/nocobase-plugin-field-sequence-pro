@@ -171,3 +171,4 @@ DB_DIALECT=postgres DB_HOST=localhost DB_PORT=5432 DB_DATABASE=myproject DB_USER
 ## License
 
 Apache-2.0
+"# nocobase-plugin-field-sequence-pro" 
